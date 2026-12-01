@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-theme-mode="auto" data-accent="evergreen">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service · Pricelert</title>
+  <meta name="description" content="Official Terms of Service for Pricelert. The licence, automated price checks, Plus purchases, refunds, acceptable use and the limits of a price tracker.">
+  <meta name="author" content="B9 Interactive">
+  <meta name="theme-color" content="#F3EFE5">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon-light.png">
+  <link rel="canonical" href="https://b9interactive.github.io/pricelert/terms.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Terms of Service · Pricelert">
+  <meta property="og:description" content="The agreement between you and B9 Interactive for the Pricelert Android app.">
+  <meta property="og:url" content="https://b9interactive.github.io/pricelert/terms.html">
+  <meta property="og:image" content="https://b9interactive.github.io/pricelert/assets/app-icon-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var mode = localStorage.getItem('pricelert-theme') || 'auto';
+        var dark = mode === 'dark' || (mode === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme-mode', mode);
+        document.documentElement.setAttribute('data-accent', localStorage.getItem('pricelert-accent') || 'evergreen');
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', dark ? '#0B110E' : '#F3EFE5');
+      } catch (e) { /* first paint uses the defaults */ }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="brand" href="index.html" aria-label="Pricelert home">
+        <span class="brand-icon">
+          <img class="icon-light" src="assets/app-icon-light.png" alt="" width="40" height="40">
+          <img class="icon-dark" src="assets/app-icon-dark.png" alt="" width="40" height="40">
+        </span>
+        <span class="brand-copy">
+          <strong>Pricelert</strong>
+          <small>Know the price. Keep the watch.</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="index.html#trust">Trust</a>
+        <a href="index.html#how">How it works</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="displayBtn" type="button" aria-label="Display settings" title="Display settings" aria-expanded="false" aria-controls="displayPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 1.8 1.8 0 0 0 0-3.6 1.8 1.8 0 0 1 0-3.6h1.2A5.8 5.8 0 0 0 19 8.2 5.2 5.2 0 0 0 13.8 3H12Zm-4.5 5.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Zm3-1.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Zm3.6 0a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg>
+        </button>
+        <button class="icon-btn no-print" id="printBtn" type="button" aria-label="Print this page" title="Print this page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 8H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3Zm-3 11H8v-5h8v5Zm3-7a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm-1-9H6v4h12V3Z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn no-print" id="menuBtn" type="button" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="display-popover" id="displayPanel" hidden>
+      <div class="display-head">
+        <strong>Display</strong>
+        <span>Saved in this browser</span>
+      </div>
+      <div class="display-row">
+        <span class="display-label">Theme</span>
+        <div class="segmented" role="group" aria-label="Theme">
+          <button type="button" data-theme-mode="auto" aria-pressed="true">Auto</button>
+          <button type="button" data-theme-mode="light" aria-pressed="false">Light</button>
+          <button type="button" data-theme-mode="dark" aria-pressed="false">Dark</button>
+        </div>
+      </div>
+      <div class="display-row">
+        <span class="display-label">Accent <b id="accentName">Evergreen</b></span>
+        <div class="swatches" id="accentSwatches" role="group" aria-label="Accent colour">
+          <button type="button" class="swatch" data-accent="evergreen" style="--swatch:#0E5B45" aria-label="Evergreen" aria-pressed="true"></button>
+          <button type="button" class="swatch" data-accent="clay" style="--swatch:#9A4F32" aria-label="Clay" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="iris" style="--swatch:#4C4A8C" aria-label="Iris" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="lime" style="--swatch:#D8F36A" aria-label="Lime" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="ocean" style="--swatch:#17607F" aria-label="Ocean" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="rose" style="--swatch:#A33F5C" aria-label="Rose" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="amber" style="--swatch:#B47A00" aria-label="Amber" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="plum" style="--swatch:#6A3F8C" aria-label="Plum" aria-pressed="false"></button>
+        </div>
+      </div>
+      <p class="display-note">No cookies, no tracking. Only your display choice is stored.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero terms-hero shell" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>Legal · Terms</p>
+        <h1>The agreement, in <em>plain words</em>.</h1>
+        <p class="lead">These Terms are a contract between you and B9 Interactive for the Pricelert Android app. They explain the licence, the automated price checks, the rules for Plus purchases and the limits that apply. If you do not agree, please uninstall the app.</p>
+        <div class="hero-meta">
+          <span class="badge solid">Terms of Service</span>
+          <span>Effective 2 December 2026</span>
+          <span>17 sections</span>
+          <span>B9 Interactive</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="legal-shell shell" id="terms">
+      <aside class="toc no-print" aria-label="Terms contents">
+        <div class="toc-head">
+          <span class="eyebrow"><span></span>On this page</span>
+          <strong>Terms of Service</strong>
+          <small>Effective 2 December 2026</small>
+        </div>
+        <details class="toc-details" open>
+          <summary>Contents</summary>
+          <nav>
+            <a href="#terms-01"><b>01</b>Acceptance and eligibility</a>
+            <a href="#terms-02"><b>02</b>The licence</a>
+            <a href="#terms-03"><b>03</b>The service and automated checks</a>
+            <a href="#terms-04"><b>04</b>Free and Plus</a>
+            <a href="#terms-05"><b>05</b>Purchases and renewal</a>
+            <a href="#terms-06"><b>06</b>Refunds</a>
+            <a href="#terms-07"><b>07</b>Acceptable use</a>
+            <a href="#terms-08"><b>08</b>Products and stores</a>
+            <a href="#terms-09"><b>09</b>Your content</a>
+            <a href="#terms-10"><b>10</b>Availability and backups</a>
+            <a href="#terms-11"><b>11</b>Disclaimers</a>
+            <a href="#terms-12"><b>12</b>Liability</a>
+            <a href="#terms-13"><b>13</b>Indemnity</a>
+            <a href="#terms-14"><b>14</b>Termination</a>
+            <a href="#terms-15"><b>15</b>Changes to these Terms</a>
+            <a href="#terms-16"><b>16</b>General</a>
+            <a href="#terms-17"><b>17</b>Contact</a>
+          </nav>
+        </details>
+      </aside>
+
+      <article class="policy">
+        <div class="print-header" aria-hidden="true">
+          <div>
+            <strong>Pricelert</strong>
+            <span>Terms of Service</span>
+          </div>
+          <div>
+            <span>Effective 2 December 2026</span>
+            <span>b9interactive@gmail.com</span>
+          </div>
+        </div>
+
+        <header class="legal-head">
+          <p class="eyebrow"><span></span>Legal · Terms</p>
+          <h2>Terms of Service</h2>
+          <p class="legal-lead">This is the official Terms of Service for the Pricelert Android app, published by B9 Interactive. It covers the licence, automated checks, Plus purchases, refunds, acceptable use and the limits that apply.</p>
+          <div class="legal-meta">
+            <span class="badge soft">17 sections</span>
+            <span>Effective 2 December 2026</span>
+            <a href="privacy.html">Privacy Policy</a>
+          </div>
+        </header>
+
+        <div class="key-points">
+          <strong>The short version</strong>
+          <ul>
+            <li>Pricelert is for personal use. You must be at least 13. If you are under the age of majority where you live, a parent or guardian must agree to these Terms for you.</li>
+            <li>The app is free. Plus is sold through Google Play as a monthly or annual subscription, or a one-time lifetime purchase.</li>
+            <li>Subscriptions renew automatically until you cancel in Google Play. Uninstalling does not cancel them.</li>
+            <li>Prices and availability come from third-party stores and can be wrong, late or blocked. Confirm at checkout.</li>
+            <li>We are not the seller of the products you track. Your statutory consumer rights are not limited.</li>
+          </ul>
+        </div>
+
+        <section class="legal-section" id="terms-01">
+          <div class="legal-title"><span>01</span><h3>Acceptance and eligibility</h3></div>
+          <p>Using the app means you accept these Terms and the Privacy Policy. If you disagree, please stop using the app and uninstall it.</p>
+          <dl class="kv">
+            <div><dt>Age</dt><dd>At least 13 years old.</dd></div>
+            <div><dt>Agreement</dt><dd>These Terms and the Privacy Policy.</dd></div>
+            <div><dt>If you disagree</dt><dd>Please stop using the app and uninstall it.</dd></div>
+            <div><dt>Under the age of majority</dt><dd>Please use the app only with a parent or guardian who agrees to these Terms for you.</dd></div>
+          </dl>
+        </section>
+
+        <section class="legal-section" id="terms-02">
+          <div class="legal-title"><span>02</span><h3>The licence</h3></div>
+          <p>B9 Interactive grants you a personal, non-exclusive, non-transferable and revocable licence to use Pricelert, subject to these Terms.</p>
+          <ul class="bullets">
+            <li>Install and use Pricelert on devices you own or control, for personal and non-commercial use.</li>
+            <li>Do not sell, rent, sublicense, redistribute or commercially exploit the app or its content.</li>
+            <li>Do not reverse engineer or extract source code except where the law expressly allows it.</li>
+            <li>Do not remove ownership notices or use our name, logo or artwork without permission.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section" id="terms-03">
+          <div class="legal-title"><span>03</span><h3>The service and automated checks</h3></div>
+          <p>Pricelert watches the pages you add and checks them on your schedule, including in the background. It records price history on your device and shows local notifications. It is local-first: there is no Pricelert account, no cloud sync, no price-data server and no advertising.</p>
+          <p>Checks run on the interval you choose. The app reads the store page from your device or opens it in an in-app browser. The store sees these requests.</p>
+          <p>Some stores block automatic checks. The app may show a saved copy of the page, ask you to enter the price, or let you open the store in your browser. A saved copy can have limited controls.</p>
+          <div class="callout">
+            <strong>Your links, your responsibility.</strong> You are responsible for the links you add and for following the terms of the stores you watch. Do not use the app to place unreasonable load on a store or to bypass access controls.
+          </div>
+        </section>
+
+        <section class="legal-section" id="terms-04">
+          <div class="legal-title"><span>04</span><h3>Free and Plus</h3></div>
+          <p>The free tier is useful on its own. The Plus page shows the current features, limits and prices.</p>
+          <div class="mini-cards">
+            <div class="mini-card"><h4>What Plus includes</h4><p>The Plus page in the app lists the current features, plan prices and limits before you buy. We keep that page up to date.</p></div>
+            <div class="mini-card"><h4>Features can change</h4><p>We may add, remove or update features based on feedback, improvements, our future roadmap, performance, legal requirements or other reasons.</p></div>
+            <div class="mini-card"><h4>If you are not satisfied</h4><p>Please contact support first and we will try to resolve it. You may also cancel the subscription in Google Play. Cancellation stops future charges, and you keep access until the end of the paid period.</p></div>
+          </div>
+        </section>
+
+        <section class="legal-section" id="terms-05">
+          <div class="legal-title"><span>05</span><h3>Purchases and renewal</h3></div>
+          <p>Google Play processes the payment and its terms apply. The seller of record depends on your country.</p>
+          <dl class="kv">
+            <div><dt>Seller</dt><dd>Depending on your country, Google or B9 Interactive is the seller of record under Google's developer terms. Google Play processes the payment in all cases.</dd></div>
+            <div><dt>Monthly</dt><dd>Auto-renewing subscription, charged at the start of each monthly period.</dd></div>
+            <div><dt>Annual</dt><dd>Auto-renewing subscription, charged at the start of each yearly period.</dd></div>
+            <div><dt>Lifetime</dt><dd>One-time purchase. No renewal.</dd></div>
+            <div><dt>Renewal</dt><dd>Google charges at or around the start of each period until you cancel, normally at least 24 hours before the next renewal.</dd></div>
+            <div><dt>Cancel</dt><dd>Google Play, Payments and subscriptions. You keep access until the end of the paid period. Google's policy is no refund for the current period, except as required by law or Google Play's refund policy.</dd></div>
+            <div><dt>Uninstall</dt><dd>Does not cancel a subscription.</dd></div>
+            <div><dt>Price changes</dt><dd>Google Play notifies you and asks for your consent where required. If you do not agree, the subscription may end at the end of the current period.</dd></div>
+          </dl>
+          <ul class="bullets">
+            <li>When a subscription or trial ends, free-plan limits apply again.</li>
+            <li>The five oldest products by add time stay active.</li>
+            <li>Newer products stay visible but are locked: they cannot be edited, checked or used for alerts.</li>
+            <li>Deleting an active product unlocks the next oldest locked product.</li>
+            <li>Resubscribe to unlock everything at once. We never delete your products for you.</li>
+          </ul>
+          <div class="callout warn">
+            <strong>Free trials.</strong> If a trial is offered, its length and the price that follows are shown before you start. Google may verify your payment method with a temporary hold. Cancel before the trial ends to avoid the first charge.
+          </div>
+        </section>
+
+        <section class="legal-section" id="terms-06">
+          <div class="legal-title"><span>06</span><h3>Refunds</h3></div>
+          <p>Google Play administers refund requests under its policy. In many countries, Google Play can refund a purchase made within the last 48 hours. After that window, Google may ask you to contact the developer.</p>
+          <p>Where Google directs you to us, we will review your request in good faith and in line with applicable law. We do not promise a refund in every case, and nothing here limits a remedy you have under mandatory consumer law.</p>
+        </section>
+
+        <section class="legal-section" id="terms-07">
+          <div class="legal-title"><span>07</span><h3>Acceptable use</h3></div>
+          <p>Use the app lawfully, for personal price tracking, and respect the stores you watch.</p>
+          <div class="mini-cards">
+            <div class="mini-card">
+              <h4>Please do</h4>
+              <ul class="bullets">
+                <li>Add links you have the right to use.</li>
+                <li>Confirm the final price on the store before you buy.</li>
+                <li>Keep your device and backup password secure.</li>
+              </ul>
+            </div>
+            <div class="mini-card">
+              <h4>Please do not</h4>
+              <ul class="bullets">
+                <li>Use the app for commercial scraping or place unreasonable load on a store.</li>
+                <li>Break a store's terms or bypass access controls.</li>
+                <li>Solve or avoid human-verification challenges.</li>
+                <li>Interfere with the app or other users.</li>
+                <li>Infringe intellectual property, privacy or other rights.</li>
+                <li>Obtain Plus without paying, except by restoring a purchase you already made.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="legal-section" id="terms-08">
+          <div class="legal-title"><span>08</span><h3>Products and stores</h3></div>
+          <p>Prices come from third-party pages and can change or be blocked.</p>
+          <div class="mini-cards">
+            <div class="mini-card"><h4>Prices can change</h4><p>We confirm a changed price on a second check before alerting and let you pick a price when a page cannot be read. We cannot guarantee every reading is correct or current.</p></div>
+            <div class="mini-card"><h4>Some pages are limited</h4><p>Some stores block automatic checks. A page shown from a saved copy may have controls that do not work. Confirm the product, seller and price on the live store.</p></div>
+            <div class="mini-card"><h4>We are not the seller</h4><p>Your purchase is a contract with the merchant, not with us. Returns, warranties and checkout terms are between you and that merchant.</p></div>
+            <div class="mini-card"><h4>Trademarks</h4><p>Merchant names and logos belong to their owners. We are not affiliated with, endorsed by or sponsored by any merchant.</p></div>
+          </div>
+          <div class="callout">
+            <strong>Confirm at checkout.</strong> Always check the final price, taxes, shipping and seller terms on the store's checkout page.
+          </div>
+        </section>
+
+        <section class="legal-section" id="terms-09">
+          <div class="legal-title"><span>09</span><h3>Your content</h3></div>
+          <p>Notes, tags and links remain yours. You give us only the limited permission needed to process your content on your device so the app can work. We do not receive it on a server and do not claim ownership. Do not add content that is unlawful, harmful or infringes someone else's rights.</p>
+        </section>
+
+        <section class="legal-section" id="terms-10">
+          <div class="legal-title"><span>10</span><h3>Availability and backups</h3></div>
+          <p>We aim to keep the app working, but stores, Android and devices can change.</p>
+          <ul class="bullets">
+            <li>We do not promise uninterrupted or error-free operation.</li>
+            <li>Features may be added, changed or removed, and older Android versions may stop being supported.</li>
+            <li>Stores may block a page or change its layout. A saved copy may have limited controls.</li>
+            <li>Your data lives on your device. If you lose it, clear storage or uninstall without a backup, it may be lost.</li>
+            <li>Keep your own backups if the data matters to you.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section" id="terms-11">
+          <div class="legal-title"><span>11</span><h3>Disclaimers</h3></div>
+          <p>Pricelert is a price tracking tool, not financial, legal or professional advice.</p>
+          <p>To the maximum extent permitted by law, the app is provided "as is" and "as available", without warranties of any kind, including fitness for a particular purpose, accuracy or non-infringement. Nothing here excludes a warranty or guarantee that cannot be excluded under your local consumer law.</p>
+        </section>
+
+        <section class="legal-section" id="terms-12">
+          <div class="legal-title"><span>12</span><h3>Liability</h3></div>
+          <p>Please confirm every price and purchase on the store page. We are not responsible for losses to the extent the law allows.</p>
+          <div class="mini-cards">
+            <div class="mini-card"><h4>Please check before you buy</h4><p>Always confirm the final price, taxes, shipping and seller terms on the store's checkout page before making any purchase. Price readings can be wrong, late or blocked.</p></div>
+            <div class="mini-card"><h4>Losses</h4><p>To the maximum extent permitted by law, B9 Interactive is not responsible for direct or indirect loss, missed alerts, store actions, device failure or a purchase you make with a merchant.</p></div>
+            <div class="mini-card"><h4>Rights that remain</h4><p>Nothing here limits liability for fraud, wilful misconduct, death or personal injury caused by negligence, or any liability that cannot be limited by law. Consumers keep all mandatory rights and remedies.</p></div>
+          </div>
+        </section>
+
+        <section class="legal-section" id="terms-13">
+          <div class="legal-title"><span>13</span><h3>Indemnity</h3></div>
+          <p>You agree to indemnify and hold harmless B9 Interactive from claims, losses and reasonable costs arising from your misuse of the app, your breach of these Terms, or your violation of another person's rights. This does not apply to the extent the claim was caused by our own negligence or breach.</p>
+        </section>
+
+        <section class="legal-section" id="terms-14">
+          <div class="legal-title"><span>14</span><h3>Termination</h3></div>
+          <p>You may stop using the app at any time and uninstall it. We may suspend or end access if you seriously breach these Terms or use the app unlawfully. Ownership, disclaimers, liability and indemnity survive termination.</p>
+        </section>
+
+        <section class="legal-section" id="terms-15">
+          <div class="legal-title"><span>15</span><h3>Changes to these Terms</h3></div>
+          <p>The effective date changes when these Terms change. We may update these Terms when the app, the law or our practices change. We will highlight material changes in the app where required. If you continue to use the app after the effective date, the revised Terms apply.</p>
+        </section>
+
+        <section class="legal-section" id="terms-16">
+          <div class="legal-title"><span>16</span><h3>General</h3></div>
+          <p>The standard legal housekeeping that keeps the rest of the document enforceable.</p>
+          <ul class="bullets">
+            <li>If any part is unenforceable, the rest remains in effect.</li>
+            <li>Our failure to enforce a right is not a waiver of it.</li>
+            <li>You may not assign these Terms without our consent. We may assign them as part of a merger, acquisition or sale of the app.</li>
+            <li>These Terms and the Privacy Policy are the entire agreement between us about the app.</li>
+            <li>The English version controls where a translation differs.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section" id="terms-17">
+          <div class="legal-title"><span>17</span><h3>Contact</h3></div>
+          <p>Questions about these Terms, purchases or the app go to <a href="mailto:b9interactive@gmail.com">b9interactive@gmail.com</a>. Please include your app version and the product or section you are asking about. Please do not send card or bank details. If we need more information, we will ask.</p>
+          <div class="copy-row">
+            <button class="btn ghost small" id="copyEmailBtn" type="button">Copy email</button>
+            <span id="copyStatus" class="copy-status" role="status"></span>
+          </div>
+        </section>
+
+        <footer class="policy-foot">
+          <span>Pricelert Terms of Service</span>
+          <span>Effective 2 December 2026</span>
+          <a href="privacy.html">Privacy Policy</a>
+        </footer>
+      </article>
+    </section>
+
+    <section class="shell terms-cta reveal">
+      <div>
+        <p class="eyebrow"><span></span>Next</p>
+        <h2>What stays on your phone.</h2>
+        <p>Read the Privacy Policy for the data Pricelert keeps, the requests it makes, purchases, backups and your privacy rights.</p>
+      </div>
+      <a class="btn primary" href="privacy.html">Read the Privacy Policy</a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Pricelert home">
+          <span class="brand-icon">
+            <img class="icon-light" src="assets/app-icon-light.png" alt="" width="40" height="40">
+            <img class="icon-dark" src="assets/app-icon-dark.png" alt="" width="40" height="40">
+          </span>
+          <span class="brand-copy"><strong>Pricelert</strong><small>Know the price. Keep the watch.</small></span>
+        </a>
+        <p>Local-first price tracking by B9 Interactive.</p>
+      </div>
+      <div class="footer-links">
+        <span class="footer-label">Documents</span>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:b9interactive@gmail.com">b9interactive@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <span class="footer-label">Pricelert</span>
+        <a href="index.html#trust">Trust</a>
+        <a href="index.html#how">How it works</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="shell footer-base">
+      <span>© 2026 B9 Interactive. Pricelert is not affiliated with any merchant.</span>
+      <span>This page uses local storage only for your theme and accent. No analytics.</span>
+    </div>
+  </footer>
+
+  <button class="to-top no-print" id="toTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

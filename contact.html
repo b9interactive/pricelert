@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-theme-mode="auto" data-accent="evergreen">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact and support · Pricelert</title>
+  <meta name="description" content="Contact Pricelert support. Email B9 Interactive for help with price checks, Plus purchases, backups, privacy requests or complaints. Replies within 30 days.">
+  <meta name="author" content="B9 Interactive">
+  <meta name="theme-color" content="#F3EFE5">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon-light.png">
+  <link rel="canonical" href="https://b9interactive.github.io/pricelert/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact and support · Pricelert">
+  <meta property="og:description" content="Email B9 Interactive for Pricelert support, privacy requests or feedback. Replies within 30 days.">
+  <meta property="og:url" content="https://b9interactive.github.io/pricelert/contact.html">
+  <meta property="og:image" content="https://b9interactive.github.io/pricelert/assets/app-icon-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var mode = localStorage.getItem('pricelert-theme') || 'auto';
+        var dark = mode === 'dark' || (mode === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme-mode', mode);
+        document.documentElement.setAttribute('data-accent', localStorage.getItem('pricelert-accent') || 'evergreen');
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', dark ? '#0B110E' : '#F3EFE5');
+      } catch (e) { /* first paint uses the defaults */ }
+    })();
+  </script>
+</head>
+<body class="contact-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="brand" href="index.html" aria-label="Pricelert home">
+        <span class="brand-icon">
+          <img class="icon-light" src="assets/app-icon-light.png" alt="" width="40" height="40">
+          <img class="icon-dark" src="assets/app-icon-dark.png" alt="" width="40" height="40">
+        </span>
+        <span class="brand-copy">
+          <strong>Pricelert</strong>
+          <small>Know the price. Keep the watch.</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="index.html#trust">Trust</a>
+        <a href="index.html#how">How it works</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="displayBtn" type="button" aria-label="Display settings" title="Display settings" aria-expanded="false" aria-controls="displayPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 1.8 1.8 0 0 0 0-3.6 1.8 1.8 0 0 1 0-3.6h1.2A5.8 5.8 0 0 0 19 8.2 5.2 5.2 0 0 0 13.8 3H12Zm-4.5 5.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Zm3-1.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Zm3.6 0a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn no-print" id="menuBtn" type="button" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="display-popover" id="displayPanel" hidden>
+      <div class="display-head">
+        <strong>Display</strong>
+        <span>Saved in this browser</span>
+      </div>
+      <div class="display-row">
+        <span class="display-label">Theme</span>
+        <div class="segmented" role="group" aria-label="Theme">
+          <button type="button" data-theme-mode="auto" aria-pressed="true">Auto</button>
+          <button type="button" data-theme-mode="light" aria-pressed="false">Light</button>
+          <button type="button" data-theme-mode="dark" aria-pressed="false">Dark</button>
+        </div>
+      </div>
+      <div class="display-row">
+        <span class="display-label">Accent <b id="accentName">Evergreen</b></span>
+        <div class="swatches" id="accentSwatches" role="group" aria-label="Accent colour">
+          <button type="button" class="swatch" data-accent="evergreen" style="--swatch:#0E5B45" aria-label="Evergreen" aria-pressed="true"></button>
+          <button type="button" class="swatch" data-accent="clay" style="--swatch:#9A4F32" aria-label="Clay" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="iris" style="--swatch:#4C4A8C" aria-label="Iris" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="lime" style="--swatch:#D8F36A" aria-label="Lime" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="ocean" style="--swatch:#17607F" aria-label="Ocean" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="rose" style="--swatch:#A33F5C" aria-label="Rose" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="amber" style="--swatch:#B47A00" aria-label="Amber" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="plum" style="--swatch:#6A3F8C" aria-label="Plum" aria-pressed="false"></button>
+        </div>
+      </div>
+      <p class="display-note">No cookies, no tracking. Only your display choice is stored.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>Support · Contact</p>
+        <h1>Support, <em>without a maze</em>.</h1>
+        <p class="lead">Questions about a price check, Plus, backups or your data? Email B9 Interactive and include the details below. Email is the support channel, there is no phone or live chat.</p>
+        <div class="hero-meta">
+          <span class="badge solid">Support</span>
+          <span>Reply within 30 days</span>
+          <span>B9 Interactive</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="mailto:b9interactive@gmail.com?subject=Pricelert%20support">Email support</a>
+          <a class="btn ghost" href="#how-to-write">What to include</a>
+        </div>
+      </div>
+
+      <aside class="hero-panel" aria-label="Support at a glance">
+        <div class="panel-top">
+          <span class="live-dot"></span>
+          <span>Support pulse</span>
+          <span class="panel-tag">Email only</span>
+        </div>
+        <div class="panel-stat"><strong>30</strong><span>day response window</span></div>
+        <div class="panel-bars">
+          <div><span>Support channel</span><b>Email</b></div>
+          <div><span>Phone or live chat</span><b>None</b></div>
+          <div><span>Plus billing</span><b>Google Play</b></div>
+        </div>
+        <div class="panel-foot"><span></span>Include your app version and the store link.</div>
+      </aside>
+    </section>
+
+    <section class="section shell" id="how-to-write">
+      <div class="section-intro reveal">
+        <p class="eyebrow"><span></span>Start here</p>
+        <h2>One email, all the context.</h2>
+        <p>A useful message gets a faster answer. Tell us what you were doing, what you expected, and what happened instead.</p>
+      </div>
+
+      <div class="contact-card reveal">
+        <div>
+          <p class="eyebrow"><span></span>Support email</p>
+          <a class="contact-email" href="mailto:b9interactive@gmail.com">b9interactive@gmail.com</a>
+          <p>Use this address for support, privacy requests and complaints. Please do not send card or bank details.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn primary" href="mailto:b9interactive@gmail.com?subject=Pricelert%20support">Email support</a>
+          <button class="btn ghost" id="copyEmailBtn" type="button">Copy email</button>
+          <span id="copyStatus" class="copy-status" role="status"></span>
+        </div>
+      </div>
+
+      <div class="check-grid reveal">
+        <div class="check-card">
+          <h3>Include</h3>
+          <ul class="bullets">
+            <li>Your app version from Android Settings, Apps, Pricelert.</li>
+            <li>The product link and the store name.</li>
+            <li>What you expected and what happened instead.</li>
+            <li>Whether it is a price check, Plus, backup or privacy request.</li>
+          </ul>
+        </div>
+        <div class="check-card">
+          <h3>Please do not send</h3>
+          <ul class="bullets dont">
+            <li>Card, bank or payment credentials.</li>
+            <li>Your Google account password.</li>
+            <li>Identity documents unless we ask for them.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="contact-note">Screenshots can help. Crop them so they show the app or the store page, not your personal details. If we need more information, we will ask.</p>
+    </section>
+
+    <section class="section shell" id="help">
+      <div class="section-intro reveal">
+        <p class="eyebrow"><span></span>What we can help with</p>
+        <h2>Pick the closest subject.</h2>
+        <p>The subject does not need to be perfect. These links prefill it so your message lands in the right place.</p>
+      </div>
+
+      <div class="support-grid">
+        <a class="support-card reveal" href="mailto:b9interactive@gmail.com?subject=Price%20check%20help">
+          <span class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m5 10V5m5 14v-7m5 7V3"/></svg>
+          </span>
+          <h3>Price checks</h3>
+          <p>A page is blocked, a price looks wrong, or a store will not load.</p>
+          <span class="support-link">Email about a price check</span>
+        </a>
+
+        <a class="support-card reveal" href="mailto:b9interactive@gmail.com?subject=Plus%20purchase%20help">
+          <span class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3V7Zm0 4h18M7 15h3"/></svg>
+          </span>
+          <h3>Plus and purchases</h3>
+          <p>A plan is missing, a restore failed, or you need help with billing.</p>
+          <span class="support-link">Email about Plus</span>
+        </a>
+
+        <a class="support-card reveal" href="mailto:b9interactive@gmail.com?subject=Backup%20help">
+          <span class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4V7Zm4 0V5h8v2M8 12h8M8 15h5"/></svg>
+          </span>
+          <h3>Backups and data</h3>
+          <p>Export, restore, encryption, or moving your watchlist to a new phone.</p>
+          <span class="support-link">Email about backups</span>
+        </a>
+
+        <a class="support-card reveal" href="mailto:b9interactive@gmail.com?subject=Privacy%20request">
+          <span class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6l7-3Z"/><path d="M9 12h6"/></svg>
+          </span>
+          <h3>Privacy requests</h3>
+          <p>Access, correction, deletion, or a question about the Privacy Policy.</p>
+          <span class="support-link">Email a privacy request</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section shell" id="answers">
+      <div class="section-intro reveal">
+        <p class="eyebrow"><span></span>Before you write</p>
+        <h2>Some answers are already here.</h2>
+        <p>These are the questions that most often need a quick answer.</p>
+      </div>
+
+      <div class="faq reveal">
+        <details class="region">
+          <summary>How do I cancel Plus? <span>Google Play</span></summary>
+          <p>Cancel in Google Play, Payments and subscriptions. Uninstalling the app does not cancel a subscription. You keep access until the end of the paid period. <a href="terms.html#terms-05">Read purchases and renewal</a>.</p>
+        </details>
+        <details class="region">
+          <summary>How do I delete my data? <span>On device</span></summary>
+          <p>Delete products individually, clear the app's storage in Android Settings, or uninstall the app. Backups remain where you saved them. <a href="privacy.html#privacy-08">Read how long data stays</a>.</p>
+        </details>
+        <details class="region">
+          <summary>Why is a price check blocked? <span>Store limits</span></summary>
+          <p>Some stores block automatic checks. The app can show a saved copy, let you pick the price yourself, or open the store in your browser. <a href="terms.html#terms-03">Read about automated checks</a>.</p>
+        </details>
+        <details class="region">
+          <summary>Do you offer phone or live chat support? <span>Email only</span></summary>
+          <p>No. Email is the support channel for everything, including privacy requests and complaints. We reply within 30 days.</p>
+        </details>
+      </div>
+      <p class="contact-note">If none of these match, email <a href="mailto:b9interactive@gmail.com">b9interactive@gmail.com</a>. Include your app version and the section or product you are asking about.</p>
+    </section>
+
+    <section class="shell terms-cta reveal">
+      <div>
+        <p class="eyebrow"><span></span>Legal documents</p>
+        <h2>The details, in full.</h2>
+        <p>The Privacy Policy explains data and your rights. The Terms explain the licence, Plus and acceptable use.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn ghost" href="privacy.html">Privacy Policy</a>
+        <a class="btn primary" href="terms.html">Terms of Service</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Pricelert home">
+          <span class="brand-icon">
+            <img class="icon-light" src="assets/app-icon-light.png" alt="" width="40" height="40">
+            <img class="icon-dark" src="assets/app-icon-dark.png" alt="" width="40" height="40">
+          </span>
+          <span class="brand-copy"><strong>Pricelert</strong><small>Know the price. Keep the watch.</small></span>
+        </a>
+        <p>Local-first price tracking by B9 Interactive.</p>
+      </div>
+      <div class="footer-links">
+        <span class="footer-label">Documents</span>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:b9interactive@gmail.com">b9interactive@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <span class="footer-label">Pricelert</span>
+        <a href="index.html#trust">Trust</a>
+        <a href="index.html#how">How it works</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="shell footer-base">
+      <span>© 2026 B9 Interactive. Pricelert is not affiliated with any merchant.</span>
+      <span>This page uses local storage only for your theme and accent. No analytics.</span>
+    </div>
+  </footer>
+
+  <button class="to-top no-print" id="toTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-theme-mode="auto" data-accent="evergreen">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy · Pricelert</title>
+  <meta name="description" content="Official Privacy Policy for Pricelert. Local-first price tracking, no account, no ads, no analytics, Google Play purchases, and clear data choices.">
+  <meta name="author" content="B9 Interactive">
+  <meta name="theme-color" content="#F3EFE5">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon-light.png">
+  <link rel="canonical" href="https://b9interactive.github.io/pricelert/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Privacy Policy · Pricelert">
+  <meta property="og:description" content="Local-first price tracking. No account, no ads, no analytics. Read the Pricelert Privacy Policy.">
+  <meta property="og:url" content="https://b9interactive.github.io/pricelert/privacy.html">
+  <meta property="og:image" content="https://b9interactive.github.io/pricelert/assets/app-icon-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var mode = localStorage.getItem('pricelert-theme') || 'auto';
+        var dark = mode === 'dark' || (mode === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme-mode', mode);
+        document.documentElement.setAttribute('data-accent', localStorage.getItem('pricelert-accent') || 'evergreen');
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', dark ? '#0B110E' : '#F3EFE5');
+      } catch (e) { /* first paint uses the defaults */ }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="brand" href="index.html" aria-label="Pricelert home">
+        <span class="brand-icon">
+          <img class="icon-light" src="assets/app-icon-light.png" alt="" width="40" height="40">
+          <img class="icon-dark" src="assets/app-icon-dark.png" alt="" width="40" height="40">
+        </span>
+        <span class="brand-copy">
+          <strong>Pricelert</strong>
+          <small>Know the price. Keep the watch.</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="index.html#trust">Trust</a>
+        <a href="index.html#how">How it works</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="displayBtn" type="button" aria-label="Display settings" title="Display settings" aria-expanded="false" aria-controls="displayPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 1.8 1.8 0 0 0 0-3.6 1.8 1.8 0 0 1 0-3.6h1.2A5.8 5.8 0 0 0 19 8.2 5.2 5.2 0 0 0 13.8 3H12Zm-4.5 5.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Zm3-1.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Zm3.6 0a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg>
+        </button>
+        <button class="icon-btn no-print" id="printBtn" type="button" aria-label="Print this page" title="Print this page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 8H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3Zm-3 11H8v-5h8v5Zm3-7a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm-1-9H6v4h12V3Z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn no-print" id="menuBtn" type="button" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="display-popover" id="displayPanel" hidden>
+      <div class="display-head">
+        <strong>Display</strong>
+        <span>Saved in this browser</span>
+      </div>
+      <div class="display-row">
+        <span class="display-label">Theme</span>
+        <div class="segmented" role="group" aria-label="Theme">
+          <button type="button" data-theme-mode="auto" aria-pressed="true">Auto</button>
+          <button type="button" data-theme-mode="light" aria-pressed="false">Light</button>
+          <button type="button" data-theme-mode="dark" aria-pressed="false">Dark</button>
+        </div>
+      </div>
+      <div class="display-row">
+        <span class="display-label">Accent <b id="accentName">Evergreen</b></span>
+        <div class="swatches" id="accentSwatches" role="group" aria-label="Accent colour">
+          <button type="button" class="swatch" data-accent="evergreen" style="--swatch:#0E5B45" aria-label="Evergreen" aria-pressed="true"></button>
+          <button type="button" class="swatch" data-accent="clay" style="--swatch:#9A4F32" aria-label="Clay" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="iris" style="--swatch:#4C4A8C" aria-label="Iris" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="lime" style="--swatch:#D8F36A" aria-label="Lime" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="ocean" style="--swatch:#17607F" aria-label="Ocean" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="rose" style="--swatch:#A33F5C" aria-label="Rose" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="amber" style="--swatch:#B47A00" aria-label="Amber" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="plum" style="--swatch:#6A3F8C" aria-label="Plum" aria-pressed="false"></button>
+        </div>
+      </div>
+      <p class="display-note">No cookies, no tracking. Only your display choice is stored.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero terms-hero shell" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>Legal · Privacy</p>
+        <h1>Your data, <em>clearly</em>.</h1>
+        <p class="lead">Pricelert is local-first. This policy explains what stays on your phone, what leaves it when a price is checked, and the choices you have. It applies to the Pricelert Android app published by B9 Interactive.</p>
+        <div class="hero-meta">
+          <span class="badge solid">Privacy Policy</span>
+          <span>Effective 2 December 2026</span>
+          <span>15 sections</span>
+          <span>B9 Interactive</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="legal-shell shell" id="privacy">
+      <aside class="toc no-print" aria-label="Privacy policy contents">
+        <div class="toc-head">
+          <span class="eyebrow"><span></span>On this page</span>
+          <strong>Privacy Policy</strong>
+          <small>Effective 2 December 2026</small>
+        </div>
+        <details class="toc-details" open>
+          <summary>Contents</summary>
+          <nav>
+            <a href="#privacy-01"><b>01</b>Publisher and contact</a>
+            <a href="#privacy-02"><b>02</b>What stays on your phone</a>
+            <a href="#privacy-03"><b>03</b>What leaves your phone</a>
+            <a href="#privacy-04"><b>04</b>Cookies and browser</a>
+            <a href="#privacy-05"><b>05</b>Permissions</a>
+            <a href="#privacy-06"><b>06</b>Purchases</a>
+            <a href="#privacy-07"><b>07</b>Backups and exports</a>
+            <a href="#privacy-08"><b>08</b>How long data stays</a>
+            <a href="#privacy-09"><b>09</b>Security</a>
+            <a href="#privacy-10"><b>10</b>Your privacy rights</a>
+            <a href="#privacy-11"><b>11</b>International transfers</a>
+            <a href="#privacy-12"><b>12</b>Children</a>
+            <a href="#privacy-13"><b>13</b>Third-party services</a>
+            <a href="#privacy-14"><b>14</b>Changes to this policy</a>
+            <a href="#privacy-15"><b>15</b>Contact and complaints</a>
+          </nav>
+        </details>
+      </aside>
+
+      <article class="policy">
+        <div class="print-header" aria-hidden="true">
+          <div>
+            <strong>Pricelert</strong>
+            <span>Privacy Policy</span>
+          </div>
+          <div>
+            <span>Effective 2 December 2026</span>
+            <span>b9interactive@gmail.com</span>
+          </div>
+        </div>
+
+        <header class="legal-head reveal">
+          <p class="eyebrow"><span></span>Legal · Privacy</p>
+          <h2>Privacy Policy</h2>
+          <p class="legal-lead">This is the official Privacy Policy for the Pricelert Android app, published by B9 Interactive. It covers the app, its local data, the price checks it makes, and the choices you have.</p>
+          <div class="legal-meta">
+            <span class="badge soft">15 sections</span>
+            <span>Effective 2 December 2026</span>
+            <a href="terms.html">Terms of Service</a>
+          </div>
+        </header>
+
+        <section class="legal-section" id="privacy-01">
+          <div class="legal-title"><span>01</span><h3>Publisher and contact</h3></div>
+          <p>Pricelert is published by B9 Interactive. We are responsible for the limited processing described in this policy.</p>
+          <dl class="kv">
+            <div><dt>Publisher</dt><dd>B9 Interactive</dd></div>
+            <div><dt>Privacy contact</dt><dd><a href="mailto:b9interactive@gmail.com">b9interactive@gmail.com</a></dd></div>
+            <div><dt>Response time</dt><dd>Within 30 days</dd></div>
+          </dl>
+        </section>
+
+        <section class="legal-section" id="privacy-02">
+          <div class="legal-title"><span>02</span><h3>What stays on your phone</h3></div>
+          <p>Pricelert is local-first. This information is stored in the app's private storage and is not sent to a Pricelert server.</p>
+          <ul class="bullets">
+            <li><strong>Watchlist and links:</strong> product names, store links, images, currency and store details.</li>
+            <li><strong>Price history:</strong> readings, targets, purchase records and savings figures.</li>
+            <li><strong>Tags and notes:</strong> your labels, reasons and purchase notes.</li>
+            <li><strong>Settings and alerts:</strong> alert rules, notification history, quiet hours and preferences.</li>
+            <li><strong>Local crash reports:</strong> at most five technical reports, kept so you can share one with support. They are never uploaded automatically.</li>
+          </ul>
+          <div class="callout"><strong>Android backup is off.</strong> This data is not copied to Google Drive or another cloud backup by the operating system. Clearing app storage or uninstalling removes it.</div>
+        </section>
+
+        <section class="legal-section" id="privacy-03">
+          <div class="legal-title"><span>03</span><h3>What leaves your phone</h3></div>
+          <p>The app contacts the stores you add on the schedule you choose, including while the app is closed.</p>
+          <div class="mini-cards">
+            <div class="mini-card"><h4>What the store sees</h4><p>Your IP address, the product URL, ordinary request headers and any cookies the store sets. We do not proxy these requests.</p></div>
+            <div class="mini-card"><h4>Merchant images</h4><p>Product images load from the store's image servers. Those servers see the request.</p></div>
+            <div class="mini-card"><h4>Google Play services</h4><p>Billing, in-app reviews and app updates. Google may process account, payment and technical data under its policy. The app receives only purchase state and product identifier, never your card or bank details.</p></div>
+            <div class="mini-card"><h4>Actions you start</h4><p>When you share, export, email support or choose a cloud folder, the information goes to the destination you chose.</p></div>
+          </div>
+        </section>
+
+        <section class="legal-section" id="privacy-04">
+          <div class="legal-title"><span>04</span><h3>Cookies and browser</h3></div>
+          <p>The in-app browser may store first-party cookies and local storage from a store on your device. Third-party cookies are disabled. Some checks keep cookies in memory only for the request.</p>
+          <p>We do not read merchant cookies, do not send them to the developer, and do not use them for advertising. Some store pages are shown from a saved copy because the store blocks automatic reading. Controls on that copy may not work.</p>
+          <div class="callout warn"><strong>Clearing cookies also clears your data.</strong> Clearing Pricelert's storage in Android Settings removes merchant cookies. It also removes your watchlist and history, so export a backup first.</div>
+        </section>
+
+        <section class="legal-section" id="privacy-05">
+          <div class="legal-title"><span>05</span><h3>Permissions</h3></div>
+          <p>Pricelert requests only these permissions.</p>
+          <dl class="kv">
+            <div><dt>Internet</dt><dd>Load merchant pages, images and price checks.</dd></div>
+            <div><dt>Network state</dt><dd>Detect when you are offline.</dd></div>
+            <div><dt>Notifications</dt><dd>Show price, target and store health alerts. Android 13 and later asks at runtime, and you can deny it.</dd></div>
+            <div><dt>Foreground service and wake lock</dt><dd>Finish a scheduled check reliably.</dd></div>
+            <div><dt>Vibration</dt><dd>Light haptic feedback. You can turn it off in Settings.</dd></div>
+            <div><dt>Google Play billing</dt><dd>Complete Plus purchases through Google Play.</dd></div>
+            <div><dt>Not requested</dt><dd>Location, contacts, camera, microphone, SMS or broad storage access.</dd></div>
+          </dl>
+        </section>
+
+        <section class="legal-section" id="privacy-06">
+          <div class="legal-title"><span>06</span><h3>Purchases</h3></div>
+          <p>Google Play processes the payment. The app receives an entitlement, never your card or bank details.</p>
+          <dl class="kv">
+            <div><dt>Processor</dt><dd>Google Play Billing processes the payment.</dd></div>
+            <div><dt>Seller</dt><dd>Depending on your country, Google or B9 Interactive is the seller of record.</dd></div>
+            <div><dt>What the app receives</dt><dd>Product identifier, purchase state, acknowledgement state and purchase token. Used only to unlock and confirm Plus.</dd></div>
+            <div><dt>What we never receive</dt><dd>Your name, email address, card number, bank details or billing address from Google Play.</dd></div>
+            <div><dt>Install identifier</dt><dd>A one-way hash derived from your device's Android ID is sent to Google Play when you start a purchase. It is not your name or email.</dd></div>
+            <div><dt>Manage or cancel</dt><dd>Google Play, Payments and subscriptions.</dd></div>
+            <div><dt>Restore</dt><dd>Lifetime is tied to your Google Play account. Use Restore purchase on the Plus page after reinstalling.</dd></div>
+          </dl>
+          <ul class="bullets">
+            <li>When a subscription or trial ends, free-plan limits apply again.</li>
+            <li>The five oldest products by add time stay active.</li>
+            <li>Newer products stay visible but are locked: they cannot be edited, checked or used for alerts.</li>
+            <li>Deleting an active product unlocks the next oldest locked product.</li>
+            <li>Resubscribe to unlock everything at once. We never delete your products for you.</li>
+          </ul>
+          <div class="callout warn"><strong>Uninstalling does not cancel.</strong> Cancel a subscription in Google Play, Payments and subscriptions. Removing the app does not stop it.</div>
+        </section>
+
+        <section class="legal-section" id="privacy-07">
+          <div class="legal-title"><span>07</span><h3>Backups and exports</h3></div>
+          <p>Backups are files you create and keep. We never receive them and cannot recover them for you.</p>
+          <div class="mini-cards">
+            <div class="mini-card"><h4>Manual backup</h4><p>You can protect it with a password you choose. If you lose the password, the file cannot be recovered.</p></div>
+            <div class="mini-card"><h4>Scheduled folder</h4><p>Written as plain JSON to a folder you select. Keep it somewhere you trust.</p></div>
+            <div class="mini-card"><h4>Cloud folder</h4><p>If you choose Google Drive or another cloud folder, that provider processes the file under its own policy.</p></div>
+          </div>
+          <p>Backups are not sent to us. If you lose a backup file or its password, we cannot restore it.</p>
+        </section>
+
+        <section class="legal-section" id="privacy-08">
+          <div class="legal-title"><span>08</span><h3>How long data stays</h3></div>
+          <p>We hold no server copy. On your device, data stays until you delete it.</p>
+          <dl class="kv">
+            <div><dt>Products</dt><dd>Until you delete them or uninstall the app.</dd></div>
+            <div><dt>Recently deleted</dt><dd>30 days, so you can restore a watch.</dd></div>
+            <div><dt>Crash reports</dt><dd>The five newest local files, replaced as new ones are written. Never uploaded automatically.</dd></div>
+            <div><dt>Backups</dt><dd>Wherever you saved them, until you delete them.</dd></div>
+            <div><dt>Cookies and local storage</dt><dd>Until you clear app storage or uninstall. Session cookies end with the app process.</dd></div>
+            <div><dt>Server copy</dt><dd>None.</dd></div>
+          </dl>
+          <p>To delete data, delete individual products, clear price history, clear the app's storage in Android Settings, or uninstall the app. Backups remain where you saved them. If you believe we hold data about you, contact us and we will investigate.</p>
+        </section>
+
+        <section class="legal-section" id="privacy-09">
+          <div class="legal-title"><span>09</span><h3>Security</h3></div>
+          <ul class="bullets">
+            <li>Data is kept in private app storage, not in shared or public storage.</li>
+            <li>Release builds use HTTPS only, block cleartext traffic and do not expose a JavaScript bridge to merchant pages.</li>
+            <li>Keep Android and Google Play services updated for security fixes.</li>
+            <li>Manual backups can be encrypted with a password you choose.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section" id="privacy-10">
+          <div class="legal-title"><span>10</span><h3>Your privacy rights</h3></div>
+          <p>Most data never leaves your device, so you can view, correct, export or delete it without waiting for us. You can also contact us at <a href="mailto:b9interactive@gmail.com">b9interactive@gmail.com</a>.</p>
+          <div class="callout"><strong>No sale or ad sharing.</strong> We do not sell personal information or share it for cross-context behavioural advertising.</div>
+
+          <details class="region">
+            <summary>EEA and UK <span>GDPR and UK GDPR</span></summary>
+            <ul class="bullets">
+              <li>Access, correction, deletion, restriction, objection and portability.</li>
+              <li>Withdraw consent for notifications or optional cloud backups at any time.</li>
+              <li>Legal bases: contract (app and purchases), legitimate interests (security and support), consent (notifications and optional cloud backups), and legal obligation.</li>
+              <li>Complain to your local data protection authority.</li>
+            </ul>
+          </details>
+          <details class="region">
+            <summary>California <span>CCPA and CPRA</span></summary>
+            <ul class="bullets">
+              <li>Know, delete, correct and opt out of the sale or sharing of personal information.</li>
+              <li>Not be discriminated against for exercising those rights.</li>
+              <li>We do not sell personal information and do not share it for cross-context behavioural advertising.</li>
+              <li>We do not collect sensitive personal information to infer characteristics.</li>
+            </ul>
+          </details>
+          <details class="region">
+            <summary>Brazil <span>LGPD</span></summary>
+            <ul class="bullets">
+              <li>Confirmation, access, correction, anonymisation, blocking or elimination.</li>
+              <li>Portability, information about sharing, and revocation of consent.</li>
+              <li>Complain to the ANPD.</li>
+            </ul>
+          </details>
+          <details class="region">
+            <summary>India <span>Digital Personal Data Protection Act, 2023</span></summary>
+            <ul class="bullets">
+              <li>Access, correction, completion, updating and erasure of your personal data.</li>
+              <li>Grievance redressal, nomination and withdrawal of consent.</li>
+              <li>Contact us first. We respond within 30 days. You may complain to the Data Protection Board of India after our grievance process.</li>
+            </ul>
+          </details>
+          <details class="region">
+            <summary>Other regions <span>Other privacy laws</span></summary>
+            <ul class="bullets">
+              <li>Contact us and we will explain the choices available to you.</li>
+              <li>You may also have the right to complain to your local regulator.</li>
+            </ul>
+          </details>
+        </section>
+
+        <section class="legal-section" id="privacy-11">
+          <div class="legal-title"><span>11</span><h3>International transfers</h3></div>
+          <p>Your watchlist, prices, notes and settings are not sent to us or to another country. Requests to merchant sites, Google Play and Google Play services may be processed in other countries by those companies under their own safeguards.</p>
+        </section>
+
+        <section class="legal-section" id="privacy-12">
+          <div class="legal-title"><span>12</span><h3>Children</h3></div>
+          <p>Pricelert is intended for people aged 13 and older and is not directed to children under 13.</p>
+          <ul class="bullets">
+            <li>We do not knowingly collect personal data from children under 13.</li>
+            <li>If you are under the age of majority where you live, use the app only with a parent or guardian.</li>
+            <li>Because the app is local-first, data added on the device stays there.</li>
+            <li>If you believe a child under 13 used the app and you want the data removed, delete it on the device or contact us.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section" id="privacy-13">
+          <div class="legal-title"><span>13</span><h3>Third-party services</h3></div>
+          <p>The app can open merchant websites and Google Play pages. Google Play services supplies billing, in-app reviews and app updates.</p>
+          <p>Merchant sites, Google Play and Google Play services are not controlled by us. Their terms and privacy policies apply. Store names and logos are trademarks of their owners. Pricelert is not affiliated with, endorsed by or sponsored by any merchant or by Google.</p>
+        </section>
+
+        <section class="legal-section" id="privacy-14">
+          <div class="legal-title"><span>14</span><h3>Changes to this policy</h3></div>
+          <p>We may update this policy when the app, the law or our practices change. Material changes will be highlighted in the app where required. The effective date above changes when the policy changes.</p>
+          <p>If you continue to use the app after an update, the revised policy applies.</p>
+        </section>
+
+        <section class="legal-section" id="privacy-15">
+          <div class="legal-title"><span>15</span><h3>Contact and complaints</h3></div>
+          <p>Questions, privacy requests and complaints go to <a href="mailto:b9interactive@gmail.com">b9interactive@gmail.com</a>. We reply within 30 days.</p>
+          <p>Please include your app version and the section you are asking about. Please do not send card or bank details.</p>
+          <div class="copy-row">
+            <button class="btn ghost small" id="copyEmailBtn" type="button">Copy email</button>
+            <span id="copyStatus" class="copy-status" role="status"></span>
+          </div>
+        </section>
+
+        <footer class="policy-foot">
+          <span>Pricelert Privacy Policy</span>
+          <span>Effective 2 December 2026</span>
+          <a href="terms.html">Terms of Service</a>
+        </footer>
+      </article>
+    </section>
+
+    <section class="shell terms-cta reveal">
+      <div>
+        <p class="eyebrow"><span></span>Next</p>
+        <h2>The agreement, in plain words.</h2>
+        <p>Read the Terms of Service that apply when you use Pricelert, including Plus, refunds, acceptable use and the limits of a price tracker.</p>
+      </div>
+      <a class="btn primary" href="terms.html">Read the Terms</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Pricelert home">
+          <span class="brand-icon">
+            <img class="icon-light" src="assets/app-icon-light.png" alt="" width="40" height="40">
+            <img class="icon-dark" src="assets/app-icon-dark.png" alt="" width="40" height="40">
+          </span>
+          <span class="brand-copy"><strong>Pricelert</strong><small>Know the price. Keep the watch.</small></span>
+        </a>
+        <p>Local-first price tracking by B9 Interactive.</p>
+      </div>
+      <div class="footer-links">
+        <span class="footer-label">Documents</span>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:b9interactive@gmail.com">b9interactive@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <span class="footer-label">Pricelert</span>
+        <a href="index.html#trust">Trust</a>
+        <a href="index.html#how">How it works</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="shell footer-base">
+      <span>© 2026 B9 Interactive. Pricelert is not affiliated with any merchant.</span>
+      <span>This page uses local storage only for your theme and accent. No analytics.</span>
+    </div>
+  </footer>
+
+  <button class="to-top no-print" id="toTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

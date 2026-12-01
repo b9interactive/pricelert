@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-theme-mode="auto" data-accent="evergreen">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricelert · Trust, privacy and terms</title>
+  <meta name="description" content="Pricelert is local-first price tracking for Android. Read the privacy promises, how price checks work, and the full Privacy Policy and Terms of Service.">
+  <meta name="author" content="B9 Interactive">
+  <meta name="theme-color" content="#F3EFE5">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon-light.png">
+  <link rel="canonical" href="https://b9interactive.github.io/pricelert/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pricelert · Trust, privacy and terms">
+  <meta property="og:description" content="Local-first price tracking. Read the privacy promises, how price checks work, and the full legal documents.">
+  <meta property="og:url" content="https://b9interactive.github.io/pricelert/">
+  <meta property="og:image" content="https://b9interactive.github.io/pricelert/assets/app-icon-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    if (window.location.hash.indexOf('#privacy-') === 0) {
+      window.location.replace('privacy.html' + window.location.hash);
+    }
+  </script>
+  <script>
+    (function () {
+      try {
+        var mode = localStorage.getItem('pricelert-theme') || 'auto';
+        var dark = mode === 'dark' || (mode === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme-mode', mode);
+        document.documentElement.setAttribute('data-accent', localStorage.getItem('pricelert-accent') || 'evergreen');
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', dark ? '#0B110E' : '#F3EFE5');
+      } catch (e) { /* first paint uses the defaults */ }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="brand" href="#top" aria-label="Pricelert home">
+        <span class="brand-icon">
+          <img class="icon-light" src="assets/app-icon-light.png" alt="" width="40" height="40">
+          <img class="icon-dark" src="assets/app-icon-dark.png" alt="" width="40" height="40">
+        </span>
+        <span class="brand-copy">
+          <strong>Pricelert</strong>
+          <small>Know the price. Keep the watch.</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#trust">Trust</a>
+        <a href="#how">How it works</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="displayBtn" type="button" aria-label="Display settings" title="Display settings" aria-expanded="false" aria-controls="displayPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 1.8 1.8 0 0 0 0-3.6 1.8 1.8 0 0 1 0-3.6h1.2A5.8 5.8 0 0 0 19 8.2 5.2 5.2 0 0 0 13.8 3H12Zm-4.5 5.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Zm3-1.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Zm3.6 0a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn no-print" id="menuBtn" type="button" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="display-popover" id="displayPanel" hidden>
+      <div class="display-head">
+        <strong>Display</strong>
+        <span>Saved in this browser</span>
+      </div>
+      <div class="display-row">
+        <span class="display-label">Theme</span>
+        <div class="segmented" role="group" aria-label="Theme">
+          <button type="button" data-theme-mode="auto" aria-pressed="true">Auto</button>
+          <button type="button" data-theme-mode="light" aria-pressed="false">Light</button>
+          <button type="button" data-theme-mode="dark" aria-pressed="false">Dark</button>
+        </div>
+      </div>
+      <div class="display-row">
+        <span class="display-label">Accent <b id="accentName">Evergreen</b></span>
+        <div class="swatches" id="accentSwatches" role="group" aria-label="Accent colour">
+          <button type="button" class="swatch" data-accent="evergreen" style="--swatch:#0E5B45" aria-label="Evergreen" aria-pressed="true"></button>
+          <button type="button" class="swatch" data-accent="clay" style="--swatch:#9A4F32" aria-label="Clay" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="iris" style="--swatch:#4C4A8C" aria-label="Iris" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="lime" style="--swatch:#D8F36A" aria-label="Lime" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="ocean" style="--swatch:#17607F" aria-label="Ocean" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="rose" style="--swatch:#A33F5C" aria-label="Rose" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="amber" style="--swatch:#B47A00" aria-label="Amber" aria-pressed="false"></button>
+          <button type="button" class="swatch" data-accent="plum" style="--swatch:#6A3F8C" aria-label="Plum" aria-pressed="false"></button>
+        </div>
+      </div>
+      <p class="display-note">No cookies, no tracking. Only your display choice is stored.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>Trust &amp; privacy</p>
+        <h1>Your watchlist stays <em>yours</em>.</h1>
+        <p class="lead">Pricelert is built local-first. No account, no cloud sync, no ads, no analytics. This page explains the promises behind the app, how a price check works, and where to read the full legal text.</p>
+        <div class="hero-meta">
+          <span class="badge solid">Privacy Policy</span>
+          <span>Legal updated 2 December 2026</span>
+          <span>B9 Interactive</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="privacy.html">Read the Privacy Policy</a>
+          <a class="btn ghost" href="terms.html">Terms of Service</a>
+        </div>
+      </div>
+
+      <aside class="hero-panel" aria-label="Privacy at a glance">
+        <div class="panel-top">
+          <span class="live-dot"></span>
+          <span>Privacy pulse</span>
+          <span class="panel-tag">On device</span>
+        </div>
+        <div class="panel-stat"><strong>0</strong><span>watchlists sent to us</span></div>
+        <div class="panel-bars">
+          <div><span>Account required</span><b>None</b></div>
+          <div><span>Ads or analytics</span><b>None</b></div>
+          <div><span>Data sold</span><b>Never</b></div>
+        </div>
+        <div class="panel-foot"><span></span>Everything important stays local.</div>
+      </aside>
+    </section>
+
+    <section class="section shell" id="trust">
+      <div class="section-intro reveal">
+        <p class="eyebrow"><span></span>The short version</p>
+        <h2>Six promises, no fine print.</h2>
+        <p>If you read nothing else, read this. The full policy follows, section by section.</p>
+      </div>
+
+      <div class="promise-grid">
+        <article class="card reveal">
+          <span class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a2 2 0 0 1 2 2v18l-7-4-7 4V4a2 2 0 0 1 2-2Z"/></svg>
+          </span>
+          <h3>On your phone</h3>
+          <p>Your watchlist, prices, notes, tags and settings stay in the app's private storage.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18a4 4 0 0 1-.6-8 5.8 5.8 0 0 1 11.2-1.7A4.5 4.5 0 0 1 17 18H6Zm9-11-9 9"/></svg>
+          </span>
+          <h3>No account, no cloud</h3>
+          <p>There is nothing to sign in to and nothing to sync. We cannot see your watchlist.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 10.6A2 2 0 0 0 12 14a2 2 0 0 0 1.4-.6M9.9 5.2A9.8 9.8 0 0 1 12 5c5.5 0 9 5.5 9 7a12 12 0 0 1-2.2 3.6M6.2 6.6C4.4 8 3 10.2 3 12c0 1.5 3.5 7 9 7 1.4 0 2.7-.4 3.8-1"/></svg>
+          </span>
+          <h3>No ads, no analytics</h3>
+          <p>No advertising SDK, no tracking SDK, no profile. The app has no use for your data beyond the watch.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16l-1.2 11H5.2L4 9Zm3 0V6a5 5 0 0 1 10 0v3"/></svg>
+          </span>
+          <h3>The store sees the check</h3>
+          <p>The store sees your IP address, the product link, ordinary request headers and cookies. We do not proxy it.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3V7Zm0 4h18M7 15h3"/></svg>
+          </span>
+          <h3>Google Play handles purchases</h3>
+          <p>Plus is billed by Google Play. We never see your card, bank details or billing address.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M4 12h16M4 17h7M17 5v4M19 15v4"/></svg>
+          </span>
+          <h3>You are in control</h3>
+          <p>Export a backup, clear history, or delete everything. There is no server copy to chase.</p>
+        </article>
+      </div>
+
+      <div class="never-strip reveal">
+        <span class="never-title">We never</span>
+        <span class="never-pill"><i>×</i>Sell your data</span>
+        <span class="never-pill"><i>×</i>Share it for ads</span>
+        <span class="never-pill"><i>×</i>Require an account</span>
+        <span class="never-pill"><i>×</i>Upload your watchlist</span>
+      </div>
+    </section>
+
+    <section class="section shell" id="how">
+      <div class="section-intro reveal">
+        <p class="eyebrow"><span></span>How it works</p>
+        <h2>A quiet check, on your terms.</h2>
+        <p>No technical detail is needed to understand the data flow. This is what happens when Pricelert checks a price.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step reveal">
+          <span class="step-number">01</span>
+          <h3>You add a link</h3>
+          <p>Paste a product page from any store. Choose how often it should be checked and what price matters to you.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step-number">02</span>
+          <h3>Pricelert checks</h3>
+          <p>The app contacts the store from your phone on your schedule, including while the app is closed.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step-number">03</span>
+          <h3>The price is kept</h3>
+          <p>The reading is added to your local history. A drop or target alert is generated on the device.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step-number">04</span>
+          <h3>You stay in charge</h3>
+          <p>If a store blocks the check, open the store, pick the price yourself, or enter it. Nothing is forced.</p>
+        </article>
+      </div>
+
+      <div class="honesty-card reveal">
+        <div>
+          <p class="eyebrow"><span></span>Honest limits</p>
+          <h3>Prices can be wrong, late or missing.</h3>
+          <p>Some stores block automatic reading, some pages change, and a saved copy may have controls that do not work. Always confirm the final price, taxes, shipping and seller on the store's checkout page.</p>
+        </div>
+        <a class="btn ghost" href="privacy.html#privacy-08">Read the data rules</a>
+      </div>
+    </section>
+
+    <section class="section shell" id="privacy">
+      <div class="section-intro reveal">
+        <p class="eyebrow"><span></span>Legal documents</p>
+        <h2>The full text, when you want it.</h2>
+        <p>The Privacy Policy and Terms of Service now have dedicated pages, so each one is easy to read, print and link from Google Play.</p>
+      </div>
+
+      <div class="doc-grid">
+        <article class="doc-card reveal">
+          <div class="doc-card-top">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <span class="badge soft">15 sections</span>
+          </div>
+          <p class="eyebrow"><span></span>Privacy</p>
+          <h3>Your data, clearly.</h3>
+          <p>What stays on your phone, what leaves it when a price is checked, cookies, purchases, backups, retention and your privacy rights.</p>
+          <div class="doc-list">
+            <span>Local-first</span>
+            <span>No account</span>
+            <span>No analytics</span>
+          </div>
+          <div class="doc-actions">
+            <a class="btn primary" href="privacy.html">Read the Privacy Policy</a>
+            <span class="doc-meta">Effective 2 December 2026</span>
+          </div>
+        </article>
+
+        <article class="doc-card reveal">
+          <div class="doc-card-top">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg>
+            </span>
+            <span class="badge soft">17 sections</span>
+          </div>
+          <p class="eyebrow"><span></span>Terms</p>
+          <h3>The agreement, in plain words.</h3>
+          <p>The licence, automated price checks, Plus, renewal, refunds, acceptable use and the limits of a price tracker.</p>
+          <div class="doc-list">
+            <span>Google Play billing</span>
+            <span>Clear renewals</span>
+            <span>Fair use</span>
+          </div>
+          <div class="doc-actions">
+            <a class="btn primary" href="terms.html">Read the Terms of Service</a>
+            <span class="doc-meta">Effective 2 December 2026</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Pricelert home">
+          <span class="brand-icon">
+            <img class="icon-light" src="assets/app-icon-light.png" alt="" width="40" height="40">
+            <img class="icon-dark" src="assets/app-icon-dark.png" alt="" width="40" height="40">
+          </span>
+          <span class="brand-copy"><strong>Pricelert</strong><small>Know the price. Keep the watch.</small></span>
+        </a>
+        <p>Local-first price tracking by B9 Interactive.</p>
+      </div>
+      <div class="footer-links">
+        <span class="footer-label">Documents</span>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:b9interactive@gmail.com">b9interactive@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <span class="footer-label">Pricelert</span>
+        <a href="#trust">Trust</a>
+        <a href="#how">How it works</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="shell footer-base">
+      <span>© 2026 B9 Interactive. Pricelert is not affiliated with any merchant.</span>
+      <span>This page uses local storage only for your theme and accent. No analytics.</span>
+    </div>
+  </footer>
+
+  <button class="to-top no-print" id="toTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
